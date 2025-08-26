@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/blocks": ["components/sections"],
+      "@/columns": ["components/sections/columns"],
+      "@/components/*": ["components/*"],
+      "@/icons": ["assets/icons"],
+      "@/layout": ["components/layout"],
+      "@/lib/*": ["lib/*"],
+      "@/marketing": ["components/marketing"],
+      "@/svgs": ["assets/svgs"],
+      "@/utils/*": ["utils/*"],
+      "@/assets/*": ["assets/*"]
+    }
+  }
+}
